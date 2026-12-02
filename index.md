@@ -12,6 +12,7 @@ My work draws on algorithmic and probabilistic methods from theoretical computer
 - **Distributed Computing**
 
 ## News
+- **[Nov. 2026]** 📄 Our preprint *[Language models spontaneously cooperate to acquire information without explicit messages or direct correctness feedback](https://hal.science/hal-05878391)* is now available on HAL.
 - **[Oct. 2026]** 🎉 Our paper *[Intermittent Cauchy walks enable optimal 3D search across target shapes and sizes](https://arxiv.org/abs/2603.10655)* was accepted for publication in *Proceedings of the National Academy of Sciences (PNAS)*.
 - **[Nov. 2025]** 🎓 I began a joint PhD in Computer Science at *Université Côte d’Azur* and the *University of Haifa*.
 - **[Jun. 2025]** 📄 Our paper *[Approximate 2-hop neighborhoods on incremental graphs: An efficient lazy approach](https://doi.org/10.14778/3749646.3749665)* was published in *Proceedings of the VLDB Endowment* (VLDB 2025, London).

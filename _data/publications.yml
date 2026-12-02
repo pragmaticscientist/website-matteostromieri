@@ -1,4 +1,10 @@
 main:
+  - title: "Language models spontaneously cooperate to acquire information without explicit messages or direct correctness feedback"
+    authors: "<strong>Matteo Stromieri</strong>, Emanuele Natale, Amos Korman"
+    conference_short: "Preprint"
+    conference: "HAL preprint, hal-05878391 (2026)."
+    pdf: "https://hal.science/hal-05878391/document"
+    notes: "Preprint · November 2026"
   - title: "Intermittent Cauchy walks enable optimal 3D search across target shapes and sizes"
     authors: "<strong>Matteo Stromieri</strong>, Emanuele Natale, Amos Korman"
     conference_short: "PNAS"
